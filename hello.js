@@ -9,4 +9,4 @@
   el.textContent = 'Hello World';
   el.style.cssText = 'background:#2563eb;color:#fff;padding:16px 32px;border-radius:8px;font-size:24px;font-family:sans-serif;';
   container.appendChild(el);
-})();--
+})();
